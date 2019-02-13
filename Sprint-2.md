@@ -1,4 +1,3 @@
-**Sprint 2 **
 our app can be found here: http://104.42.146.209 
 
 our paper prototypes can be found here: [google doc](https://docs.google.com/document/d/1Lp2t0DFzFkC_EpOW1scDu0dhrX0HBlxLZSX8eopuzb4/edit?usp=sharing)
