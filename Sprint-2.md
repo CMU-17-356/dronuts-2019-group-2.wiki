@@ -6,3 +6,4 @@ our overall data models with examples and schema can be found here: [schema and 
       
 data models: https://github.com/CMU-17-356/dronuts-2019-group-2/blob/master/dataSchema.js
 
+data model tests: https://github.com/CMU-17-356/dronuts-2019-group-2/blob/master/data.test.js
